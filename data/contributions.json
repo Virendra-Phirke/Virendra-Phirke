@@ -1,13 +1,13 @@
 {
   "username": "virendra-phirke",
-  "generated_at": "2026-12-12T21:44:57Z",
+  "generated_at": "2026-12-13T12:11:23Z",
   "range": {
-    "start": "2025-12-07",
-    "end": "2026-12-12"
+    "start": "2025-12-14",
+    "end": "2026-12-13"
   },
-  "total_contributions": 2142,
-  "active_days": 233,
-  "avg_per_active_day": 9.2,
+  "total_contributions": 2088,
+  "active_days": 229,
+  "avg_per_active_day": 9.1,
   "current_streak": {
     "length": 148,
     "start": "2026-07-18",
@@ -25,7 +25,7 @@
   "monthly": [
     {
       "month": "2025-12",
-      "total": 64
+      "total": 9
     },
     {
       "month": "2026-01",
@@ -73,38 +73,10 @@
     },
     {
       "month": "2026-12",
-      "total": 47
+      "total": 48
     }
   ],
   "days": [
-    {
-      "date": "2025-12-07",
-      "count": 10
-    },
-    {
-      "date": "2025-12-08",
-      "count": 42
-    },
-    {
-      "date": "2025-12-09",
-      "count": 0
-    },
-    {
-      "date": "2025-12-10",
-      "count": 2
-    },
-    {
-      "date": "2025-12-11",
-      "count": 0
-    },
-    {
-      "date": "2025-12-12",
-      "count": 1
-    },
-    {
-      "date": "2025-12-13",
-      "count": 0
-    },
     {
       "date": "2025-12-14",
       "count": 0
@@ -1559,7 +1531,11 @@
     },
     {
       "date": "2026-12-12",
-      "count": 1
+      "count": 2
+    },
+    {
+      "date": "2026-12-13",
+      "count": 0
     }
   ]
 }
